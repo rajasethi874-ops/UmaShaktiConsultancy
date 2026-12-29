@@ -614,6 +614,9 @@ main > .docled { margin-top: var(--section-y); background: var(--mint); }
 .doc-grid { display: grid; gap: 48px; }
 .doc-grid > * { min-width: 0; }
 .doc-media { overflow: hidden; max-width: 460px; }
+.attrib > * { display: block; }
+.attrib b { font-size: 1.25rem; }
+.attrib .text-link { display: inline-flex; align-items: center; min-height: 44px; }
 .doc-media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 65% 75%; }
 .quote {
   margin: 24px 0 32px;
